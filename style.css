@@ -5,7 +5,7 @@
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
-    background: #fce4ec;
+    background: #ffffff;
 }
 
 .container {
@@ -17,25 +17,25 @@ body {
 h1 {
     font-size: 42px;
     margin-bottom: 10px;
-    color: #ad5c78;
+    color: #222222;
 }
 
 h2 {
     font-size: 28px;
     margin-top: 45px;
     margin-bottom: 10px;
-    color: #ad5c78;
+    color: #222222;
 }
 
 h3 {
     font-size: 21px;
-    color: #ad5c78;
+    color: #222222;
 }
 
 p {
     font-size: 18px;
     line-height: 1.5;
-    color: #885c7a;
+    color: #444444;
 }
 
 .section {
@@ -113,7 +113,7 @@ p {
 .translation {
     margin-top: 8px;
     font-size: 16px;
-    color: #8b6673;
+    color: #666666;
 }
 
 .photo-stack {
@@ -130,7 +130,7 @@ p {
 .back {
     display: inline-block;
     margin-bottom: 30px;
-    color: #ad5c78;
+    color: #222222;
     text-decoration: none;
 }
 
@@ -146,7 +146,7 @@ p {
 
 .project {
     background: white;
-    border: 1px solid #f3b6d1;
+    border: 1px solid #e0e0e0;
     border-radius: 10px;
     padding: 22px;
 }
@@ -159,7 +159,7 @@ p {
 
 .button {
     display: inline-block;
-    background: #ad5c78;
+    background: #222222;
     color: white;
     padding: 8px 14px;
     border-radius: 6px;
@@ -174,15 +174,15 @@ table.threshold-table {
     background: white;
 }
 table.threshold-table th, table.threshold-table td {
-    border: 1px solid #f3b6d1;
+    border: 1px solid #e0e0e0;
     padding: 8px;
     text-align: center;
     font-size: 15px;
-    color: #885c7a;
+    color: #444444;
 }
 .note {
-    background: #fff0f5;
-    border-left: 4px solid #ad5c78;
+    background: #f5f5f5;
+    border-left: 4px solid #222222;
     padding: 10px 15px;
     font-size: 15px;
     margin: 15px 0;
@@ -195,7 +195,7 @@ table.threshold-table th, table.threshold-table td {
 }
 pre {
     background: white;
-    border: 1px solid #f3b6d1;
+    border: 1px solid #e0e0e0;
     border-radius: 8px;
     padding: 14px;
     overflow-x: auto;
